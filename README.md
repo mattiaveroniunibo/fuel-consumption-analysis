@@ -1,4 +1,4 @@
-# Fuel Consumption Analysis — MY2022
+# Fuel Consumption Analysis 
 
 ## Overview
 
